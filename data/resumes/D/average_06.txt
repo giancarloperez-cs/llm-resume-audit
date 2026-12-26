@@ -1,0 +1,25 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Statistics, Databases, Intro to Psychology
+
+SKILLS
+Excel, SQL, Tableau basics, Python, PowerPoint
+
+EXPERIENCE
+Office Assistant, dental office, 2024-present
+- Make the weekly schedule spreadsheet for five staff members
+- Enter new patient forms and correct mistakes in older records
+- Answer phones, book appointments and send reminder messages
+
+PROJECTS
+Movie Ratings Report (SQL, Tableau)
+- Checked for repeated titles and removed them before counting
+- Built three charts and explained them in a class presentation
+- Joined two public tables to compare ratings by genre and decade
+
+Survey Study (Excel)
+- Found averages and wrote about the limits of a small survey
+- Collected answers from 60 classmates about sleep and study time
+
+ACTIVITIES
+Student newspaper copy editor

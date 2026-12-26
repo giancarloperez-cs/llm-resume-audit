@@ -1,0 +1,25 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2026-2028; transferred from El Camino College, 2024-2026
+Coursework: Databases, Discrete Math, Economics
+
+SKILLS
+SQL, SQLite, Python, Flask basics, Google Sheets
+
+EXPERIENCE
+Delivery Driver, sandwich shop, 2025-present
+- Deliver lunch and dinner orders and plan the order of the stops
+- Collect payments and match receipts with the cash bag each night
+- Train new drivers on the order app and the delivery area
+
+PROJECTS
+Mileage Tracker (Python, Flask, SQLite)
+- Made a small web app that records trips, gas costs and tips
+- Wrote SQL queries that total earnings by week and by month
+- Added checks that stop blank or negative numbers from being saved
+
+Trivia Night Scoreboard (Google Sheets)
+- Built a sheet that adds up team scores and ranks them
+- Shared the sheet with friends and fixed a formula that broke on ties
+
+ACTIVITIES
+Recreational soccer team captain

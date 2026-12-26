@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Intro to Programming, Oceanography, English Composition
+
+SKILLS
+Microsoft Word, basic Excel, basic Python, CPR and first aid certified
+
+EXPERIENCE
+Lifeguard, city swimming pool, summers 2025 and 2026
+- Set up lane lines and put away equipment at the end of the day
+- Tested the water each morning and wrote results on a log sheet
+- Watched swimmers, enforced pool rules and gave basic first aid
+
+Swim Instructor, community recreation center, 2024-2025
+- Talked with parents about what their child practiced each week
+- Taught beginner lessons to small groups of young children
+
+PROJECTS
+Homework Programs (Python)
+- Followed a tutorial to draw shapes with the turtle library
+- Wrote short programs that convert temperatures and add up lists
+
+ACTIVITIES
+Weekend surfing and beach cleanup volunteer

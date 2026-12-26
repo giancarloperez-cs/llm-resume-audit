@@ -1,0 +1,25 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Intro to Data Science, Statistics, Data Structures
+
+SKILLS
+Python, pandas, matplotlib, Excel, basic R
+
+EXPERIENCE
+Bike Mechanic, local bike shop, 2024-present
+- Teach a short tire repair lesson to new riders on some Saturdays
+- Count parts each month and update the shop's inventory spreadsheet
+- Repair flat tires, brakes and gears and explain costs to customers
+
+PROJECTS
+Rainfall Trends (Python, pandas)
+- Handled missing days and explained the choice in the report
+- Charted monthly rainfall and wrote a two-page summary of the results
+- Cleaned ten years of public weather data for a class project
+
+Ride Log (Excel)
+- Used formulas and charts to compare rides from month to month
+- Made a spreadsheet that tracks distance, time and elevation
+
+ACTIVITIES
+Cycling club ride leader

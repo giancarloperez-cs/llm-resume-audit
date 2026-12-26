@@ -1,0 +1,25 @@
+EDUCATION
+Computer Science (transfer pathway), El Camino College, 2025-2027
+Coursework: Object-Oriented Programming, Data Structures, Discrete Math
+
+SKILLS
+C#, Unity, Java, Git, basic JavaScript
+
+EXPERIENCE
+Coding Class Assistant, children's activity center, 2025-present
+- Help kids ages 8 to 12 finish block coding lessons
+- Set up laptops before class and solve simple login problems
+- Give the lead teacher notes on which lessons were confusing
+
+PROJECTS
+Cave Runner (C#, Unity)
+- Made a side-scrolling game with three levels as a club project
+- Programmed the jumping, enemy movement and score counter
+- Changed the first level after six club members tested the game
+
+Bus Seat Booking (Java)
+- Worked with a partner on a class program that books bus seats
+- Wrote the classes for trips and riders and saved data to a file
+
+ACTIVITIES
+Game development club member

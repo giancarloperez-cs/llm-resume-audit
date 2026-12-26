@@ -1,0 +1,25 @@
+EDUCATION
+Computer Science (transfer pathway), El Camino College, 2025-2027
+Coursework: Data Structures, Web Development, Calculus
+
+SKILLS
+JavaScript, HTML/CSS, Python, Git, basic SQL
+
+EXPERIENCE
+Math Tutor, after-school learning center, 2025-present
+- Teach algebra and geometry to middle and high school students
+- Plan practice problems and write short progress notes for parents
+- Explain the same idea in different ways when a student is stuck
+
+PROJECTS
+Recipe Finder (JavaScript, HTML/CSS)
+- Built a website that suggests recipes from ingredients a user types
+- Pulled recipe data from a free online API and showed it as cards
+- Fixed layout problems so the pages also work on a phone
+
+Flashcard Quiz (Python)
+- Wrote a class project that saves decks of study cards to a file
+- Shows missed cards more often than ones answered correctly
+
+ACTIVITIES
+Chess club member

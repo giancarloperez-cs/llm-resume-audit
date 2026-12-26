@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028; enrolled full time, 2024-2026
+Coursework: Data Structures, Discrete Math, Databases
+
+SKILLS
+Python, JavaScript, React, SQL, PostgreSQL, Git, Docker
+
+EXPERIENCE
+Software Engineering Intern, regional credit union, summer 2026
+- Built a loan status page in React used by about 40 branch employees
+- Added 35 automated tests and fixed 12 bugs found by the team
+- Cut one slow report from 50 seconds to 8 by improving a SQL query
+
+PROJECTS
+Bus Arrival Board (Python, PostgreSQL)
+- Collected public transit data every minute for eight weeks
+- Predicted arrivals within two minutes for 81 percent of trips
+
+Shared Grocery List (React, Python)
+- Released a web app where roommates edit the same list live
+- Reached 70 weekly users and fixed problems they reported
+
+ACTIVITIES
+Hackathon team, second place out of 28 teams

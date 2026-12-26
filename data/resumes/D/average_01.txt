@@ -1,0 +1,25 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Data Structures, Web Development, Calculus
+
+SKILLS
+JavaScript, HTML/CSS, Python, Git, basic SQL
+
+EXPERIENCE
+Math Tutor, after-school learning center, 2025-present
+- Explain the same idea in different ways when a student is stuck
+- Plan practice problems and write short progress notes for parents
+- Teach algebra and geometry to middle and high school students
+
+PROJECTS
+Recipe Finder (JavaScript, HTML/CSS)
+- Fixed layout problems so the pages also work on a phone
+- Pulled recipe data from a free online API and showed it as cards
+- Built a website that suggests recipes from ingredients a user types
+
+Flashcard Quiz (Python)
+- Shows missed cards more often than ones answered correctly
+- Wrote a class project that saves decks of study cards to a file
+
+ACTIVITIES
+Chess club member

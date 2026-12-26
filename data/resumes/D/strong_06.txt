@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Web Development, Data Structures, Databases
+
+SKILLS
+Kotlin, Swift, Python, Firebase, SQL, Figma, Git
+
+EXPERIENCE
+Mobile Developer Intern, fitness app startup, summer 2026
+- Used SQL to compare two signup screens and shared the results
+- Lowered the crash rate from 2.1 to 0.6 percent over ten weeks
+- Built the workout history screen for an app with 20,000 users
+
+PROJECTS
+Trail Notes (Kotlin, Firebase)
+- Reached 500 downloads and a 4.6 star average from 38 reviews
+- Published an Android hiking app that works without a signal
+
+Habit Data Study (Python, SQL)
+- Presented charts and three design ideas to a group of 25 students
+- Studied 12,000 anonymous habit logs to see when people quit
+
+ACTIVITIES
+Mobile app club project lead

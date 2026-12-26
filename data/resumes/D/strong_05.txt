@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Databases, Statistics, Data Structures
+
+SKILLS
+SQL, Python, Power BI, Excel, R, Airflow basics, Git
+
+EXPERIENCE
+Business Intelligence Intern, city transportation department, summer 2026
+- Wrote Python checks that flagged 1,200 bad rows before loading
+- Created a Power BI report used in monthly planning meetings
+- Cleaned 3 years of parking records and removed 8,000 duplicates
+
+PROJECTS
+Air Quality Pipeline (Python, SQL)
+- Ran for four months with 99 percent of scheduled loads finished
+- Loads readings from 30 public sensors every hour into a database
+
+Bakery Sales Forecast (R, Excel)
+- Helped the owner cut unsold bread by about 15 percent in six weeks
+- Used two years of sales from a local bakery to plan daily baking
+
+ACTIVITIES
+Volunteer data helper at a food bank

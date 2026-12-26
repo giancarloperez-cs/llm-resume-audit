@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Object-Oriented Programming, Data Structures, Statistics
+
+SKILLS
+Python, TypeScript, Playwright, SQL, Excel, GitHub Actions, Git
+
+EXPERIENCE
+Test Automation Intern, medical scheduling software company, summer 2026
+- Automated 60 browser tests that were once checked by hand
+- Shortened testing before each release from two days to four hours
+- Used SQL to study failed tests and made a weekly chart for 9 engineers
+
+PROJECTS
+Accessibility Checker (TypeScript)
+- Made a browser extension that flags low contrast and missing labels
+- Reached 240 installs and answered feedback from users
+
+Flaky Test Finder (Python)
+- Analyzed 5,000 test results to spot tests that fail at random
+- Found 11 unreliable tests in a public code project and reported them
+
+ACTIVITIES
+Peer mentor for 8 new programmers

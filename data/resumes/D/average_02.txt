@@ -1,0 +1,25 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Object-Oriented Programming, Databases, Statistics
+
+SKILLS
+Java, SQL, MySQL, Excel, Git
+
+EXPERIENCE
+Pharmacy Clerk, neighborhood drugstore, 2025-present
+- Call customers when a prescription is ready or delayed
+- Keep patient information private and follow store privacy rules
+- Check out customers and look up orders in the pharmacy system
+
+PROJECTS
+Library Checkout System (Java, MySQL)
+- Presented the finished program to the class and answered questions
+- Designed four database tables and wrote the overdue book search
+- Worked with two classmates on a program that tracks loaned books
+
+Clinic Wait Times (Excel)
+- Made pivot tables and two charts for a statistics class report
+- Used a practice data set to compare average waits by weekday
+
+ACTIVITIES
+Volunteer at weekend blood drives

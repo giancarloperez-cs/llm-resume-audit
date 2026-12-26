@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Intro to Programming, Intro to Psychology, English Composition
+
+SKILLS
+Basic Python, Google Docs, email, latte art, scheduling
+
+EXPERIENCE
+Barista, independent coffee shop, 2025-present
+- Clean the espresso machine and write supply needs on a whiteboard
+- Open the shop two mornings a week and count the cash drawer
+- Make hot and cold drinks and warm up pastries for customers
+
+Babysitter, three local families, 2024-2026
+- Cooked simple dinners, helped with homework and kept bedtimes
+- Cared for children ages four to nine on evenings and weekends
+
+PROJECTS
+Intro Class Work (Python)
+- Changed a sample quiz program so it asked questions about coffee
+- Did short assignments about strings, variables and while loops
+
+ACTIVITIES
+Baking and a monthly book club

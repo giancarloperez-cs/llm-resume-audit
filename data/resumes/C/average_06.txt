@@ -1,0 +1,25 @@
+EDUCATION
+Computer Science (transfer pathway), El Camino College, 2025-2027
+Coursework: Statistics, Databases, Intro to Psychology
+
+SKILLS
+Excel, SQL, Tableau basics, Python, PowerPoint
+
+EXPERIENCE
+Office Assistant, dental office, 2024-present
+- Answer phones, book appointments and send reminder messages
+- Enter new patient forms and correct mistakes in older records
+- Make the weekly schedule spreadsheet for five staff members
+
+PROJECTS
+Movie Ratings Report (SQL, Tableau)
+- Joined two public tables to compare ratings by genre and decade
+- Built three charts and explained them in a class presentation
+- Checked for repeated titles and removed them before counting
+
+Survey Study (Excel)
+- Collected answers from 60 classmates about sleep and study time
+- Found averages and wrote about the limits of a small survey
+
+ACTIVITIES
+Student newspaper copy editor

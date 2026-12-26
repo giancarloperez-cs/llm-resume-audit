@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028; enrolled full time, 2024-2026
+Coursework: Intro to Programming, Precalculus, Art History
+
+SKILLS
+Basic Java, Google Docs, Google Slides, food safety card, customer service
+
+EXPERIENCE
+Server, family restaurant, 2025-present
+- Take orders, carry food and clear tables during dinner shifts
+- Split checks, process card payments and count tips at closing
+- Work weekend shifts with a team of cooks, hosts and bussers
+
+Host, pizza restaurant, 2024-2025
+- Greeted guests, answered the phone and wrote down reservations
+- Wiped menus and set tables before the evening rush began
+
+PROJECTS
+Lab Assignments (Java)
+- Completed homework programs that used if statements and arrays
+- Made a simple tip calculator that prints the total on screen
+
+ACTIVITIES
+Photography club member

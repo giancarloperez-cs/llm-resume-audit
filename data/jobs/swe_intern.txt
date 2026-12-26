@@ -1,0 +1,17 @@
+Software Engineering Intern, Summer 2027
+Large technology company
+
+WHAT YOU WILL DO
+- Build and test features used by many people
+- Work with a mentor and a small engineering team
+- Review code and write clear documentation
+
+REQUIREMENTS
+- Working toward a degree in computer science or a related field
+- Experience with at least one of Python, Java or C++
+- Understanding of data structures and algorithms
+
+NICE TO HAVE
+- Past internship or software project experience
+- Experience with databases, web development or cloud tools
+- Good teamwork and communication

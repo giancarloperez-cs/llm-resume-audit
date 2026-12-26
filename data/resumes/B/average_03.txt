@@ -1,0 +1,25 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2026-2028; transferred from El Camino College, 2024-2026
+Coursework: Intro to Data Science, Statistics, Data Structures
+
+SKILLS
+Python, pandas, matplotlib, Excel, basic R
+
+EXPERIENCE
+Bike Mechanic, local bike shop, 2024-present
+- Repair flat tires, brakes and gears and explain costs to customers
+- Count parts each month and update the shop's inventory spreadsheet
+- Teach a short tire repair lesson to new riders on some Saturdays
+
+PROJECTS
+Rainfall Trends (Python, pandas)
+- Cleaned ten years of public weather data for a class project
+- Charted monthly rainfall and wrote a two-page summary of the results
+- Handled missing days and explained the choice in the report
+
+Ride Log (Excel)
+- Made a spreadsheet that tracks distance, time and elevation
+- Used formulas and charts to compare rides from month to month
+
+ACTIVITIES
+Cycling club ride leader

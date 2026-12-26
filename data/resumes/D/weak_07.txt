@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Intro to Programming, Music Appreciation, Precalculus
+
+SKILLS
+Basic Java, Microsoft Word, basic Excel, lawn equipment, guitar
+
+EXPERIENCE
+Crew Member, movie theater, 2025-present
+- Direct guests to seats and report sound or picture problems
+- Sweep theaters between shows and take out trash at closing
+- Sell tickets and snacks and scan tickets at the front door
+
+Landscaping Helper, family friend's business, summer 2024
+- Loaded tools each morning and cleaned them at the end of the day
+- Mowed lawns, trimmed hedges and hauled away yard waste
+
+PROJECTS
+Weekly Labs (Java)
+- Made a program that prints a random song title from a short list
+- Finished starter code exercises on methods and simple classes
+
+ACTIVITIES
+Guitar player in a garage band

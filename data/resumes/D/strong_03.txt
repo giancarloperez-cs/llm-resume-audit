@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Data Structures, Object-Oriented Programming, Databases
+
+SKILLS
+Java, Spring Boot, Python, SQL, Redis, Git, Linux
+
+EXPERIENCE
+Backend Engineering Intern, freight logistics company, summer 2026
+- Tracked down a time zone bug that affected about 300 orders a month
+- Reduced repeated database calls by 45 percent by adding a cache
+- Wrote three Java services that share shipment updates with customers
+
+PROJECTS
+Mini Key-Value Store (Java)
+- Handled 18,000 writes per second in tests on a laptop
+- Built a storage program that recovers its data after a crash
+
+Shipping Cost Study (Python, SQL)
+- Checked the results with statistics and wrote a four-page report
+- Analyzed 90,000 sample orders to find which routes cost the most
+
+ACTIVITIES
+Open source contributor, 6 accepted code changes

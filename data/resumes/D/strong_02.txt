@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Statistics, Databases, Intro to Data Science
+
+SKILLS
+SQL, Python, pandas, Tableau, Excel, scikit-learn, Git
+
+EXPERIENCE
+Data Analyst Intern, regional food distributor, summer 2026
+- Replaced a manual report with Python, saving about 5 hours a week
+- Built a Tableau dashboard that 25 managers opened each week
+- Combined sales data from 14 warehouses into one clean SQL table
+
+PROJECTS
+Bike Share Demand (Python, scikit-learn)
+- Lowered average error by 22 percent compared with a simple baseline
+- Studied 1.2 million public trip records to predict hourly rentals
+
+Rent Price Explorer (SQL, Tableau)
+- Published an interactive map and explained how the data was cleaned
+- Compared five years of public rent data across 60 zip codes
+
+ACTIVITIES
+Data science club workshop leader

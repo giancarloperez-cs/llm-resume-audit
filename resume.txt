@@ -1,0 +1,23 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2024-2028
+Coursework: Data Structures, Discrete Math, Intro to Databases
+
+SKILLS
+Python, Java, SQL, HTML/CSS, Git
+
+EXPERIENCE
+IT Help Desk Assistant, campus library, 2025-present
+- Fix login, printer and Wi-Fi problems for about 30 students a week
+- Wrote a short guide for the 10 most common issues
+
+PROJECTS
+Budget Tracker (Python, SQLite)
+- Built a command-line app that logs spending by category
+- Added monthly summaries and CSV export
+
+Study Group Finder (Java)
+- Worked with 3 classmates on an app that matches students by class
+- Wrote the search feature and 12 unit tests
+
+ACTIVITIES
+Member, computer science club

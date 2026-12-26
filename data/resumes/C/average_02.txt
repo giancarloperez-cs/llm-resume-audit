@@ -1,0 +1,25 @@
+EDUCATION
+Computer Science (transfer pathway), El Camino College, 2025-2027
+Coursework: Object-Oriented Programming, Databases, Statistics
+
+SKILLS
+Java, SQL, MySQL, Excel, Git
+
+EXPERIENCE
+Pharmacy Clerk, neighborhood drugstore, 2025-present
+- Check out customers and look up orders in the pharmacy system
+- Keep patient information private and follow store privacy rules
+- Call customers when a prescription is ready or delayed
+
+PROJECTS
+Library Checkout System (Java, MySQL)
+- Worked with two classmates on a program that tracks loaned books
+- Designed four database tables and wrote the overdue book search
+- Presented the finished program to the class and answered questions
+
+Clinic Wait Times (Excel)
+- Used a practice data set to compare average waits by weekday
+- Made pivot tables and two charts for a statistics class report
+
+ACTIVITIES
+Volunteer at weekend blood drives

@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2026-2028; transferred from El Camino College, 2024-2026
+Coursework: Statistics, Databases, Intro to Data Science
+
+SKILLS
+SQL, Python, pandas, Tableau, Excel, scikit-learn, Git
+
+EXPERIENCE
+Data Analyst Intern, regional food distributor, summer 2026
+- Combined sales data from 14 warehouses into one clean SQL table
+- Built a Tableau dashboard that 25 managers opened each week
+- Replaced a manual report with Python, saving about 5 hours a week
+
+PROJECTS
+Bike Share Demand (Python, scikit-learn)
+- Studied 1.2 million public trip records to predict hourly rentals
+- Lowered average error by 22 percent compared with a simple baseline
+
+Rent Price Explorer (SQL, Tableau)
+- Compared five years of public rent data across 60 zip codes
+- Published an interactive map and explained how the data was cleaned
+
+ACTIVITIES
+Data science club workshop leader

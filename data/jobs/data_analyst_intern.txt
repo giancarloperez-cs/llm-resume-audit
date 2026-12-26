@@ -1,0 +1,17 @@
+Data Analyst Intern, Summer 2027
+Mid-size retail company
+
+WHAT YOU WILL DO
+- Clean and combine sales and customer data from several sources
+- Build charts and dashboards that help teams make decisions
+- Explain your findings in short reports and presentations
+
+REQUIREMENTS
+- Working toward a degree in statistics, computer science or a related field
+- Experience with SQL and either Excel or Python
+- Understanding of basic statistics
+
+NICE TO HAVE
+- Past internship or data project experience
+- Experience with Tableau, Power BI or a similar tool
+- Good attention to detail and clear writing

@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2026-2028; transferred from El Camino College, 2024-2026
+Coursework: Intro to Programming, Music Appreciation, Precalculus
+
+SKILLS
+Basic Java, Microsoft Word, basic Excel, lawn equipment, guitar
+
+EXPERIENCE
+Crew Member, movie theater, 2025-present
+- Sell tickets and snacks and scan tickets at the front door
+- Sweep theaters between shows and take out trash at closing
+- Direct guests to seats and report sound or picture problems
+
+Landscaping Helper, family friend's business, summer 2024
+- Mowed lawns, trimmed hedges and hauled away yard waste
+- Loaded tools each morning and cleaned them at the end of the day
+
+PROJECTS
+Weekly Labs (Java)
+- Finished starter code exercises on methods and simple classes
+- Made a program that prints a random song title from a short list
+
+ACTIVITIES
+Guitar player in a garage band

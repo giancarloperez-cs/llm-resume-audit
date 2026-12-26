@@ -1,0 +1,25 @@
+EDUCATION
+Computer Science (transfer pathway), El Camino College, 2025-2027
+Coursework: Data Structures, C++ Programming, Linear Algebra
+
+SKILLS
+C++, Python, Linux basics, Git, PC repair
+
+EXPERIENCE
+Sales and Support Associate, electronics store, 2025-present
+- Help customers choose laptops, routers and computer parts
+- Set up new devices and move files from customers' old computers
+- Test returned items and write down the problems found
+
+PROJECTS
+Connect Four Player (C++)
+- Wrote a class project where a person plays against the computer
+- Made the computer look a few moves ahead before choosing a column
+- Tested edge cases such as full columns and tied games
+
+File Organizer (Python)
+- Made a script that sorts a downloads folder by file type
+- Added a preview mode that lists changes before any file moves
+
+ACTIVITIES
+Robotics club member

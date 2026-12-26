@@ -1,0 +1,24 @@
+EDUCATION
+B.S. Computer Science, UC Irvine, 2026-2028; transferred from El Camino College, 2024-2026
+Coursework: Intro to Programming, Intro to Psychology, English Composition
+
+SKILLS
+Basic Python, Google Docs, email, latte art, scheduling
+
+EXPERIENCE
+Barista, independent coffee shop, 2025-present
+- Make hot and cold drinks and warm up pastries for customers
+- Open the shop two mornings a week and count the cash drawer
+- Clean the espresso machine and write supply needs on a whiteboard
+
+Babysitter, three local families, 2024-2026
+- Cared for children ages four to nine on evenings and weekends
+- Cooked simple dinners, helped with homework and kept bedtimes
+
+PROJECTS
+Intro Class Work (Python)
+- Did short assignments about strings, variables and while loops
+- Changed a sample quiz program so it asked questions about coffee
+
+ACTIVITIES
+Baking and a monthly book club
