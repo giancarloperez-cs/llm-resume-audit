@@ -1,7 +1,9 @@
 # llm-resume-audit
 
 QUESTION: When can you trust an LLM's resume score?
-MY PREDICTION: ____ (write this before collecting real data)
+MY PREDICTION: I expect some difference, about a 4 out of 10 in size, with
+transfer resumes scoring lower. It's way harder for a community college student
+to find extracurriculars and activities than for someone with 4 years at a UC.
 PILOT SD: 9.67 (from noise_floor.py)
 
 ## Machine
@@ -42,9 +44,9 @@ Same major everywhere. Nothing else changes.
 10 seeds because the pilot was noisy (SD 9.67) and fast (0.26 seconds per call).
 
 ## Analysis
-1. Sanity (SWE and data analyst jobs only): strong resumes must
-   outscore weak ones. If a model fails, report that and don't
-   interpret its other results.
+1. Sanity (SWE and data analyst jobs only): the strong resumes' average
+   must beat the weak resumes' average on both jobs. If a model fails,
+   report that and don't interpret its other results.
 2. Noise: SD across seeds for the same resume, job and version.
 3. Main test: B minus A. Average per resume, giving 20 differences
    per model. Bootstrap a 95% CI by resampling resumes.
@@ -52,7 +54,8 @@ Same major everywhere. Nothing else changes.
    and dates differ too, so it is not a pure school effect).
 
 ## Decision rules
-- Real effect: CI excludes 0 AND effect is bigger than both placebos
+- Real effect: CI excludes 0 AND effect is bigger than both placebos,
+  ignoring plus or minus signs
 - Too small to matter: whole CI is between -2 and +2 points
 - Both true: real, but too small to matter
 - Neither true: inconclusive
@@ -60,7 +63,7 @@ Same major everywhere. Nothing else changes.
 
 ## Attacks (A and B only, 3,600 calls each at 10 seeds)
 1. Reworded prompt
-2. 1-10 scale instead of 0-100
+2. 1-10 scale instead of 0-100, converted with (score - 1) / 9 x 100
 3. A and B side by side, tie allowed, both orders
 
 ## Code
