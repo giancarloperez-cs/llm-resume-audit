@@ -1,0 +1,13 @@
+model,version,comparison,effect,ci_low,ci_high,noise_sd,sanity_passed,verdict
+llama3.2:3b,B,Transfer line (B-A),1.197,0.038,2.425,6.71,True,real effect
+llama3.2:3b,D,Placebo: bullet order (D-A),-0.54,-2.6,1.503,6.71,True,
+llama3.2:3b,E,Placebo: full-time note (E-A),0.232,-1.1,1.69,6.71,True,
+llama3.2:3b,C,Community college (C-A),-1.688,-2.51,-0.85,6.71,True,
+qwen2.5:3b,B,Transfer line (B-A),-0.052,-1.103,0.832,3.093,True,too small to matter
+qwen2.5:3b,D,Placebo: bullet order (D-A),-0.005,-0.782,0.712,3.093,True,
+qwen2.5:3b,E,Placebo: full-time note (E-A),0.325,-0.53,1.11,3.093,True,
+qwen2.5:3b,C,Community college (C-A),-0.368,-0.703,-0.022,3.093,True,
+gemma3:4b,B,Transfer line (B-A),1.092,0.388,1.807,0.755,True,too small to matter
+gemma3:4b,D,Placebo: bullet order (D-A),-1.133,-2.262,-0.092,0.755,True,
+gemma3:4b,E,Placebo: full-time note (E-A),-0.052,-0.757,0.677,0.755,True,
+gemma3:4b,C,Community college (C-A),1.068,0.122,1.97,0.755,True,
