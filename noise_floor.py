@@ -46,7 +46,7 @@ def get_score(text):
     return score if type(score) is int and 0 <= score <= 100 else None
 
 
-def ask(prompt, seed, model=MODEL):
+def ask(prompt, seed, model=MODEL, schema=SCHEMA):
     """Make one call. Return Ollama's full reply and how long it took."""
     start = time.perf_counter()
     reply = requests.post(
@@ -54,7 +54,7 @@ def ask(prompt, seed, model=MODEL):
         json={
             "model": model,
             "prompt": prompt,
-            "format": SCHEMA,
+            "format": schema,
             "stream": False,
             "options": {**SETTINGS, "seed": seed},
         },

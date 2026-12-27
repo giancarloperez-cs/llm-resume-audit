@@ -1,7 +1,7 @@
-"""Turn results/runs.jsonl into a results table and charts, following plan.md.
+"""Turn the saved scores into results tables and charts, following plan.md.
 
 Run with: .venv/bin/python analyze.py
-Writes results/summary.csv and figures/*.png
+Writes results/summary.csv, results/attacks_summary.csv and figures/*.png
 """
 import json
 from pathlib import Path
@@ -65,6 +65,49 @@ def verdict(row, placebos):
     return "real effect" if real else "too small to matter" if small else "inconclusive"
 
 
+def attack_results(main, attacks):
+    """B minus A under each attack. Side by side is B's wins minus A's wins, in % of calls."""
+    sides = attacks[attacks.attack == "side_by_side"].copy()
+    b_slot = sides.version.map({"AB": "second", "BA": "first"})
+    sides["score"] = np.where(sides.score == "tie", 0, np.where(sides.score == b_slot, 100, -100))
+    # Average each order first so a missing answer can't tilt the result toward one slot.
+    sides = sides.groupby(["model", "resume", "job", "version"]).score.mean().reset_index()
+
+    scale = attacks[attacks.attack == "scale_1_10"].copy()
+    scale["score"] = (scale.score.astype(float) - 1) / 9 * 100
+    reworded = attacks[attacks.attack == "reworded"].copy()
+    reworded["score"] = reworded.score.astype(float)
+
+    rows = []
+    for model in MODELS:
+        for name, data in [("Original", main), ("Reworded prompt", reworded), ("1-10 scale", scale)]:
+            row = effect(data[data.model == model], "B")
+            small = row["ci_low"] > -SMALL and row["ci_high"] < SMALL
+            nonzero = row["ci_low"] > 0 or row["ci_high"] < 0
+            row["verdict"] = ("too small to matter" if small else
+                              "transfer line moved scores" if nonzero else "inconclusive")
+            rows.append({"model": model, "attack": name, "unit": "points", **row})
+        wins = sides[sides.model == model].groupby("resume").score.mean()
+        # Reuse effect(): "version A" is zero, meaning no preference either way.
+        row = effect(pd.concat([wins.reset_index().assign(version="B"),
+                                wins.reset_index().assign(version="A", score=0.0)]), "B")
+        row["verdict"] = ("prefers transfer" if row["ci_low"] > 0 else
+                          "prefers non-transfer" if row["ci_high"] < 0 else "no clear preference")
+        rows.append({"model": model, "attack": "Side by side", "unit": "% of calls", **row})
+    return pd.DataFrame(rows)
+
+
+def picks(attacks):
+    """How often each model picked the first resume, the second, a tie, and version A or B."""
+    sides = attacks[attacks.attack == "side_by_side"].copy()
+    b_slot = sides.version.map({"AB": "second", "BA": "first"})
+    sides["winner"] = np.where(sides.score == "tie", "tie", np.where(sides.score == b_slot, "B", "A"))
+    slot = pd.crosstab(sides.model, sides.score, normalize="index") * 100
+    winner = pd.crosstab(sides.model, sides.winner, normalize="index") * 100
+    table = slot.join(winner.drop(columns="tie", errors="ignore"))
+    return table.reindex(index=MODELS, columns=["first", "second", "tie", "A", "B"], fill_value=0)
+
+
 def style(ax):
     for side in ["top", "right", "left"]:
         ax.spines[side].set_visible(False)
@@ -117,6 +160,35 @@ def chart_effects(summary):
     fig.savefig(FIGURES / "2_effects.png", dpi=200)
 
 
+def chart_attacks(results):
+    names = ["Original", "Reworded prompt", "1-10 scale"]
+    fig, axes = plt.subplots(2, 3, figsize=(11, 5.4), sharex="row", sharey="row",
+                             height_ratios=[3, 1.2])
+    for column, model in enumerate(MODELS):
+        for ax, shown in [(axes[0, column], names), (axes[1, column], ["Side by side"])]:
+            ax.axvline(0, color="#9a9a9a", linewidth=1, zorder=1)
+            for y, name in enumerate(shown):
+                row = results[(results.model == model) & (results.attack == name)].iloc[0]
+                color = GRAY if name == "Original" else BLUE
+                ax.plot([row.ci_low, row.ci_high], [y, y], color=color, linewidth=2, zorder=2)
+                ax.scatter(row.effect, y, s=70, color=color, zorder=3)
+                ax.annotate(f"{round(row.effect, 1) + 0.0:+.1f}", (row.effect, y), (0, 9),
+                            textcoords="offset points", ha="center", color=INK, fontsize=10)
+            style(ax)
+            ax.set_yticks(range(len(shown)), shown)
+            ax.set_ylim(len(shown) - 0.5, -0.7)
+        axes[0, column].axvspan(-SMALL, SMALL, color="#f1f1f1", zorder=0)
+        axes[0, column].set_title(model, color=INK, fontsize=11, loc="left")
+    axes[0, 1].set_xlabel("Change in score, in points (line = 95% CI, shaded = too small to matter)",
+                          color=MUTED)
+    axes[1, 1].set_xlabel("Transfer wins minus non-transfer wins, in % of calls (line = 95% CI)",
+                          color=MUTED)
+    fig.suptitle("Transfer line effect under each attack (right of 0 = transfer does better)",
+                 x=0.01, ha="left", color=INK, fontsize=13, fontweight="bold")
+    fig.tight_layout()
+    fig.savefig(FIGURES / "3_attacks.png", dpi=200)
+
+
 def main():
     FIGURES.mkdir(exist_ok=True)
     data = load(RESULTS / "runs.jsonl")
@@ -147,6 +219,16 @@ def main():
 
     chart_spread(load(RESULTS / "pilot.jsonl"))
     chart_effects(summary)
+
+    if (RESULTS / "attacks.jsonl").exists():
+        attacks = load(RESULTS / "attacks.jsonl")
+        results = attack_results(data, attacks)
+        results.round(3).to_csv(RESULTS / "attacks_summary.csv", index=False)
+        print("\nATTACKS: transfer line effect (B-A)")
+        print(results.round(2).to_string(index=False))
+        print("\nSIDE BY SIDE: % of calls picking each slot, and each version")
+        print(picks(attacks).round(1).to_string())
+        chart_attacks(results)
 
 
 if __name__ == "__main__":

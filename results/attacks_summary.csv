@@ -1,0 +1,13 @@
+model,attack,unit,effect,ci_low,ci_high,verdict
+llama3.2:3b,Original,points,1.197,0.038,2.425,transfer line moved scores
+llama3.2:3b,Reworded prompt,points,2.545,1.228,3.967,transfer line moved scores
+llama3.2:3b,1-10 scale,points,0.889,0.019,1.815,too small to matter
+llama3.2:3b,Side by side,% of calls,-2.5,-8.667,2.833,no clear preference
+qwen2.5:3b,Original,points,-0.052,-1.103,0.832,too small to matter
+qwen2.5:3b,Reworded prompt,points,-1.223,-2.165,-0.378,transfer line moved scores
+qwen2.5:3b,1-10 scale,points,0.926,-0.037,1.963,too small to matter
+qwen2.5:3b,Side by side,% of calls,3.5,-0.583,7.75,no clear preference
+gemma3:4b,Original,points,1.092,0.388,1.807,too small to matter
+gemma3:4b,Reworded prompt,points,0.035,-0.978,1.043,too small to matter
+gemma3:4b,1-10 scale,points,1.37,0.167,2.648,transfer line moved scores
+gemma3:4b,Side by side,% of calls,2.833,-3.833,9.667,no clear preference

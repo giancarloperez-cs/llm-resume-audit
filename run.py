@@ -10,7 +10,7 @@ from pathlib import Path
 
 import requests
 
-from noise_floor import PROMPT, SETTINGS, ask, get_score
+from noise_floor import PROMPT, SCHEMA, SETTINGS, ask, get_score
 
 HERE = Path(__file__).parent
 RESUMES = HERE / "data" / "resumes"
@@ -21,33 +21,34 @@ OUT = HERE / "results" / "runs.jsonl"
 MODELS = ["llama3.2:3b", "qwen2.5:3b", "gemma3:4b"]
 VERSIONS = "ABCDE"
 SEEDS = range(1, 11)
+KEYS = ("model", "resume", "job", "version", "seed")  # what makes a call unique
 
 
-def load_done():
+def load_done(path=OUT, keys=KEYS):
     """Return the calls already saved, so they can be skipped."""
     done = set()
-    if not OUT.exists():
+    if not path.exists():
         return done
-    text = OUT.read_text()
+    text = path.read_text()
     if text and not text.endswith("\n"):  # the last save was cut off partway
-        with OUT.open("a") as f:
+        with path.open("a") as f:
             f.write("\n")
     for line in text.splitlines():
         try:
             row = json.loads(line)
         except ValueError:
             continue
-        done.add((row["model"], row["resume"], row["job"], row["version"], row["seed"]))
+        done.add(tuple(row[k] for k in keys))
     return done
 
 
-def score_once(prompt, seed, model):
+def score_once(prompt, seed, model, schema=SCHEMA, parse=get_score):
     """Get one score. Retry an invalid answer once with a new seed. Keep every attempt."""
     attempts = []
     for used_seed in (seed, seed + 1000):
-        raw, seconds = ask(prompt, used_seed, model)
+        raw, seconds = ask(prompt, used_seed, model, schema)
         raw.pop("context", None)  # long list of token numbers we don't need
-        score = get_score(raw["response"])
+        score = parse(raw["response"])
         attempts.append({"seed": used_seed, "score": score,
                          "seconds": round(seconds, 3), "raw": raw})
         if score is not None:

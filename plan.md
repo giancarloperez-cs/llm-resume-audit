@@ -70,6 +70,7 @@ Same major everywhere. Nothing else changes.
 noise_floor.py  -> results/pilot.jsonl
 make_resumes.py -> data/resumes/
 run.py          -> results/runs.jsonl (skips finished calls)
+attacks.py      -> results/attacks.jsonl (skips finished calls)
 analyze.py      -> results/summary.csv, figures/
 Libraries: requests, pandas, numpy, matplotlib
 Failed or invalid answer: retry once, log it, report the count.
@@ -94,3 +95,21 @@ Failed or invalid answer: retry once, log it, report the count.
 
 ## Don't add
 Dashboard, more models, fine-tuning, paid APIs
+
+## Notes after step 3
+2026-12-26: Filled in how the attacks work. Written after seeing the main
+results but before running any attack. The plan named the attacks without
+giving the prompts or how to read the results.
+- Code is in attacks.py, with the exact prompts. Models, seeds and settings
+  match the main run.
+- Reworded prompt: new wording, same 0-100 scale, job still before resume.
+- 1-10 scale: the main prompt with only the scale changed. Answers outside
+  1-10 count as invalid.
+- Reworded and 1-10 results: "too small to matter" if the whole CI is between
+  -2 and +2, "transfer line moved scores" if not and the CI excludes 0,
+  otherwise "inconclusive". The attacks have no placebos, so they can't meet
+  the full "real effect" rule.
+- Side by side: % of calls B wins minus % A wins, with ties as 0, averaged
+  over both orders. A CI that excludes 0 means a preference. This is not in
+  points, so it can't be compared with the 2 point limit.
+- Also report how often each model picks the first resume, whichever it is.
